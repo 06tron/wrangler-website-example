@@ -1,7 +1,7 @@
 wrangler-example
-""""""""""""""""
+################
 
-.. csv-table:: Files
+.. csv-table::
 
 	wrangler.jsonc,Required
 	.gitignore,Optional
@@ -19,3 +19,14 @@ Commands
 
 ``npx wrangler deploy``
 	Deploys site to Cloudflare
+
+In Use
+""""""
+
+.. csv-table::
+
+	bigb.6t.lt
+	home.6t.lt
+	latest.6t.lt
+	svg.6t.lt
+	tackle.6t.lt

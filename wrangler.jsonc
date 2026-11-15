@@ -1,0 +1,15 @@
+{
+	"name": "unnamed-example",
+	"compatibility_date": "2026-09-22",
+	"assets": {
+		"directory": "static-assets",
+		"html_handling": "auto-trailing-slash"
+	},
+	"routes": [
+		{
+			"custom_domain": true,
+			"pattern": "example.6t.lt"
+		}
+	],
+	"$schema": "/usr/local/lib/node_modules/wrangler/config-schema.json"
+}

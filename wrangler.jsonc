@@ -1,27 +1,27 @@
 {
-	"name": "unnamed-example",
-	"compatibility_date": "2026-09-22", // occasionally reset to current day
-	"main": "src/index.ts",
-	"assets": {
-		"directory": "static-assets",
-		// "html_handling": "none",
-		"not_found_handling": "404-page"
+	"name":"unnamed-example",
+	"compatibility_date":"2026-09-22", // occasionally reset to current day
+	"main":"src/index.ts",
+	"assets":{
+		"directory":"static-assets",
+		// "html_handling":"none",
+		"not_found_handling":"404-page"
 	},
-	"routes": [
+	"routes":[
 		{
-			"custom_domain": true,
-			"pattern": "example.6t.lt"
+			"custom_domain":true,
+			"pattern":"example.6t.lt"
 		}
 	],
-	"env": {
-		"staging": {
-			"routes": [
+	"env":{
+		"staging":{
+			"routes":[
 				{
-					"custom_domain": true,
-					"pattern": "test.example.6t.lt"
+					"custom_domain":true,
+					"pattern":"test.example.6t.lt"
 				}
 			]
 		}
 	},
-	"$schema": "/usr/local/lib/node_modules/wrangler/config-schema.json"
+	"$schema":"/Users/06tron/.nvm/versions/node/v26.15.0/lib/node_modules/wrangler/config-schema.json"
 }

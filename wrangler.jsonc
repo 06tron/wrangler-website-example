@@ -1,0 +1,30 @@
+{
+	"name":"unnamed-example",
+	"compatibility_date":"2026-09-22", // occasionally reset to current day
+	"main":"src/index.ts",
+	"assets":{
+		"directory":"static-assets",
+		// "html_handling":"none",
+		"run_worker_first":[
+			"/"
+		],
+		"not_found_handling":"404-page"
+	},
+	"routes":[
+		{
+			"custom_domain":true,
+			"pattern":"example.6t.lt"
+		}
+	],
+	"env":{
+		"staging":{
+			"routes":[
+				{
+					"custom_domain":true,
+					"pattern":"test.example.6t.lt"
+				}
+			]
+		}
+	},
+	"$schema":"/Users/06tron/.nvm/versions/node/v26.15.0/lib/node_modules/wrangler/config-schema.json"
+}

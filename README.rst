@@ -1,4 +1,4 @@
-wrangler-example
+wrangler-website-example
 ################
 
 .. csv-table::
@@ -25,8 +25,8 @@ In Use
 
 .. csv-table::
 
-	bigb.6t.lt
-	home.6t.lt
-	latest.6t.lt
-	svg.6t.lt
-	tackle.6t.lt
+	bigb.6t.lt,Unreleased
+	home.6t.lt,https://tangled.org/6t.lt/home.6t.lt
+	latest.6t.lt,Unreleased
+	svg.6t.lt,Unreleased
+	tackle.6t.lt,Unreleased

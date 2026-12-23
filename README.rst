@@ -9,7 +9,7 @@ wrangler-website-example
 	static-assets/a.html,Example
 	static-assets/b/index.html,Example
 	README.rst,Example
-	git-push-min.sh,Example
+	git-push-main.sh,Example
 
 Commands
 """"""""
@@ -20,11 +20,11 @@ Commands
 ``npx wrangler deploy``
 	Deploys site to Cloudflare
 
-``git clone --branch min --single-branch git@github.com:06tron/wrangler-website-example.git``
+``git clone --branch main --single-branch git@github.com:06tron/wrangler-website-example.git new-repo-name``
 	Start a new repository using the minimal version of this template and an SSH remote
 
-``./git-push-min.sh``
-	Not part of the example, only used within this repository to update the minimal template branch at https://github.com/06tron/wrangler-website-example/tree/min
+``./git-push-main.sh``
+	Not part of the example, only used within this repository to update the minimal template branch at https://github.com/06tron/wrangler-website-example/tree/main
 
 In Use
 """"""

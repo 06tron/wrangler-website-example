@@ -1,7 +1,6 @@
 BSD Zero Clause License
 
-Copyright (c) 2026, Matthew Richardson
-(https://orcid.org/0009-0001-0977-2029).
+Copyright (c) 2026, Matthew Richardson (https://orcid.org/0009-0001-0977-2029).
 
 Permission to use, copy, modify, and/or distribute this software for any
 purpose with or without fee is hereby granted.
